@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ak Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1>Akhilesh Yadav</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h2>Hello, I'm Akhilesh Yadav 👋</h2>
+    <p>Aspiring Software Developer | Full Stack Learner</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    
+        <p>
+I am a dedicated Computer Science student aspiring to become a professional software developer. 
+I have a solid foundation in programming languages like Python and C++, along with hands-on experience in web development. 
+Currently, I am focused on mastering Full Stack Web development  and building real-world projects. 
+I am highly motivated to learn new technologies and aim to contribute to impactful software solutions.
+</p>
+    
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Programming Languages</h2>
+    <div class="skills-container">
+        <div class="skill">Python</div>
+        <div class="skill">C++</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React Js</div>
+        <div class="skill">Node Js</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Mini Social Media App</h3>
+        <p>A full-stack app where users can login, create posts, like and comment.</p>
+    </div>
+
+    <div class="project">
+        <h3>URL Shortener</h3>
+        <p>Backend project using Node.js to shorten long URLs.</p>
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: akhileshyadav840060@gmail.com</p>
+    <p>Phone: +91 9170238042</p>
+    <p>GitHub: github.com/akhilesh-1222</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Ak Portfolio. All rights reserved.</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
